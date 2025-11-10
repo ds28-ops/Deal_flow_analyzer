@@ -1,0 +1,29 @@
+# Deal Flow Analyzer - Python Dependencies
+# ==========================================
+
+# Core LangChain
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+langchain-text-splitters>=0.3.0
+
+# Vector Store (using the newer langchain-chroma package)
+langchain-chroma>=0.1.0
+chromadb>=0.4.22
+
+# Environment & Configuration
+python-dotenv>=1.0.0
+
+# Text Processing
+tiktoken>=0.5.2
+
+# LangSmith (for tracing)
+langsmith>=0.1.0
+langchainhub>=0.1.14
+
+# Additional utilities
+numpy>=1.24.0
+
+# Streamlit Frontend
+streamlit>=1.31.0
